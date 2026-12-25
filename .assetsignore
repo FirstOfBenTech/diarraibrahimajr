@@ -1,0 +1,5 @@
+# Wrangler publishes the whole repository root (see wrangler.jsonc).
+# Allowlist: nothing is public unless it is listed here. Without this file,
+# .git, docs and the agent instructions are served to everyone.
+/*
+!/index.html
